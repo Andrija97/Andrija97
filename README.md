@@ -4,9 +4,7 @@
   </h1>
 </div>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="320" alt="Coding animation" />
-</div>
+
 
 ### About Me
 I am a passionate developer who enjoys learning, building, and improving my skills through practical projects.  
