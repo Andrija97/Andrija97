@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./banner.jpg" width="100%" alt="Andrija97 Banner" />
+</div>
 
 
 ### About Me
