@@ -1,8 +1,3 @@
-<div align="center">
-  <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7DD3FC&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Andrija+%F0%9F%91%8B;Python+Developer;Problem+Solver;Always+learning" alt="Typing SVG" />
-  </h1>
-</div>
 
 
 
