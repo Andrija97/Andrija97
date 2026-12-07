@@ -18,6 +18,7 @@ I focus on problem solving, clean code, and continuous development as a programm
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Problem%20Solving-4EAA25?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Debugging-FF6B6B?style=for-the-badge" />
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 </p>
 
 ### Current Focus
